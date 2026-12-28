@@ -1,7 +1,7 @@
 # OpenRA-Map-Loader 1.0
 A standalone Delphi unit for discovering and loading OpenRA maps without external sprite assets. The repository includes the Delphi project files and a prebuilt .exe of a minimal VCL sample viewer showing that the loader works and how to wire it up.   
               
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/LaMitaOne)    
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/OpenRA-Map-Loader)    
 
 <img height="500" alt="Unbenannt" src="https://github.com/user-attachments/assets/b1d0466f-8cf4-4e8a-814a-79d7d78d414b" />
   
