@@ -4,7 +4,10 @@ A standalone Delphi unit for discovering and loading OpenRA maps without externa
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/OpenRA-Map-Loader)    
 
 <img height="500" alt="Unbenannt" src="https://github.com/user-attachments/assets/b1d0466f-8cf4-4e8a-814a-79d7d78d414b" />
-  
+   
+• Official openRA project website: https://www.openra.net/   
+• Community maps (.oramap): https://resource.openra.net/maps/  
+   
 **Features:** 
   
 • Map discovery: Scans a chosen folder for packed .oramap ZIP archives and unpacked map directories containing map.yaml and map.bin, sorted case-insensitively by entry name.   
